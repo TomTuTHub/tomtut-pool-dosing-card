@@ -13,6 +13,8 @@ Custom Lovelace Dashboard Card für die **[TomTuT Pool Dosing Integration](https
 
 ![TomTuT Pool Dosing Card](screenshots/card-preview.png)
 
+*Vorschau der Card, im Browser gerendert, mit Beispielwerten.*
+
 ---
 
 ## Features
